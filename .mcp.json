@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "jonmrogers-com": {
+      "type": "http",
+      "url": "https://jonmrogers.com/wp-json/mcp/v1/http",
+      "headers": {
+        "Authorization": "Bearer O)c@KBXdja85FO(%xe3K^qga"
+      }
+    }
+  }
+}
